@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-08T21:25:58.207305+00:00",
+  "lastUpdated": "2026-12-10T00:09:11.071782+00:00",
   "county": "sedgwick",
-  "totalLeads": 254,
+  "totalLeads": 255,
   "sources": {
-    "tax_delinquent": 253,
+    "tax_delinquent": 254,
     "tax_foreclosure": 1,
     "probate": 0,
     "state_warrant": 0
@@ -19,9 +19,9 @@
       "filingDate": "October 1, 2026",
       "caseNumber": null,
       "notes": "Tax foreclosure auction. Visit sedgwickcounty.org/treasurer",
-      "scrapedAt": "2026-12-08T21:25:52.819402+00:00",
+      "scrapedAt": "2026-12-10T00:09:05.626954+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "3d468ff082a1",
@@ -33,9 +33,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:05.568575+00:00",
+      "scrapedAt": "2026-12-10T00:07:28.414077+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "1054af3aeac7",
@@ -47,9 +47,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:05.597070+00:00",
+      "scrapedAt": "2026-12-10T00:07:28.447848+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "c5842fccba1b",
@@ -61,9 +61,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:05.608845+00:00",
+      "scrapedAt": "2026-12-10T00:07:28.464960+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "e6e4859ed9d1",
@@ -75,9 +75,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:05.621048+00:00",
+      "scrapedAt": "2026-12-10T00:07:28.482916+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "3b1c65893840",
@@ -89,9 +89,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:05.632707+00:00",
+      "scrapedAt": "2026-12-10T00:07:28.498587+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "2c4bfd896851",
@@ -103,9 +103,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:05.644362+00:00",
+      "scrapedAt": "2026-12-10T00:07:28.518921+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "15d17621dda2",
@@ -117,9 +117,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:05.656773+00:00",
+      "scrapedAt": "2026-12-10T00:07:28.539598+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "d235cfaa1bdd",
@@ -131,9 +131,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:05.668151+00:00",
+      "scrapedAt": "2026-12-10T00:07:28.558481+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "76944849cbdf",
@@ -145,9 +145,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:05.679985+00:00",
+      "scrapedAt": "2026-12-10T00:07:28.574976+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "c833493ac450",
@@ -159,9 +159,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:05.691906+00:00",
+      "scrapedAt": "2026-12-10T00:07:28.590959+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "cf4e4bc42f9a",
@@ -173,9 +173,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:14.580264+00:00",
+      "scrapedAt": "2026-12-10T00:07:35.182389+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "78d24ababddb",
@@ -187,9 +187,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:14.591340+00:00",
+      "scrapedAt": "2026-12-10T00:07:35.198051+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "d3d0bc2817b7",
@@ -201,9 +201,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:14.603166+00:00",
+      "scrapedAt": "2026-12-10T00:07:35.213557+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "8f1a3f1120d8",
@@ -215,9 +215,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:14.615323+00:00",
+      "scrapedAt": "2026-12-10T00:07:35.231013+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "8f60a8c9a976",
@@ -229,9 +229,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:14.626569+00:00",
+      "scrapedAt": "2026-12-10T00:07:35.247367+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "c8bb8771542b",
@@ -243,9 +243,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:14.638045+00:00",
+      "scrapedAt": "2026-12-10T00:07:35.264390+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "3209770b3bc1",
@@ -257,9 +257,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:14.651250+00:00",
+      "scrapedAt": "2026-12-10T00:07:35.282199+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "eadcad131f3a",
@@ -271,9 +271,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:14.662495+00:00",
+      "scrapedAt": "2026-12-10T00:07:35.298243+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "f8cf339f78a8",
@@ -285,9 +285,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:14.673246+00:00",
+      "scrapedAt": "2026-12-10T00:07:35.313170+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "e2a48ad7c6c3",
@@ -299,9 +299,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:14.684327+00:00",
+      "scrapedAt": "2026-12-10T00:07:35.328479+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "38d78aa652ad",
@@ -313,9 +313,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:19.743650+00:00",
+      "scrapedAt": "2026-12-10T00:07:40.180338+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "9b862d101390",
@@ -327,9 +327,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:19.755554+00:00",
+      "scrapedAt": "2026-12-10T00:07:40.197239+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "922aff8cc050",
@@ -341,9 +341,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:19.766457+00:00",
+      "scrapedAt": "2026-12-10T00:07:40.213192+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "07e95ff41dc3",
@@ -355,9 +355,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:19.778410+00:00",
+      "scrapedAt": "2026-12-10T00:07:40.230841+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "9e0af59d0a99",
@@ -369,9 +369,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:19.791153+00:00",
+      "scrapedAt": "2026-12-10T00:07:40.246566+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "2916caea5960",
@@ -383,9 +383,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:19.802902+00:00",
+      "scrapedAt": "2026-12-10T00:07:40.262495+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "ac45dea5b43e",
@@ -397,9 +397,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:19.814445+00:00",
+      "scrapedAt": "2026-12-10T00:07:40.277840+00:00",
       "firstSeenDate": "2026-12-04",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "2d31990a895a",
@@ -411,9 +411,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:19.825993+00:00",
+      "scrapedAt": "2026-12-10T00:07:40.292932+00:00",
       "firstSeenDate": "2026-12-04",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "9120469f432c",
@@ -425,9 +425,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:19.836939+00:00",
+      "scrapedAt": "2026-12-10T00:07:40.307960+00:00",
       "firstSeenDate": "2026-12-04",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "8ea6ed023c20",
@@ -439,9 +439,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:19.848486+00:00",
+      "scrapedAt": "2026-12-10T00:07:40.323221+00:00",
       "firstSeenDate": "2026-12-04",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "85107a5ac2df",
@@ -453,9 +453,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:24.221559+00:00",
+      "scrapedAt": "2026-12-10T00:07:44.119225+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "98894b863868",
@@ -467,9 +467,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:24.232946+00:00",
+      "scrapedAt": "2026-12-10T00:07:44.134917+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "b7ee5bedaf11",
@@ -481,9 +481,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:24.244319+00:00",
+      "scrapedAt": "2026-12-10T00:07:44.149872+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "295fb2a6ebc1",
@@ -495,9 +495,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:24.255721+00:00",
+      "scrapedAt": "2026-12-10T00:07:44.165556+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "0c4d8ce07d47",
@@ -509,9 +509,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:24.267312+00:00",
+      "scrapedAt": "2026-12-10T00:07:44.181107+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "526f93f1b53f",
@@ -523,9 +523,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:24.278626+00:00",
+      "scrapedAt": "2026-12-10T00:07:44.195765+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "57da602e21eb",
@@ -537,9 +537,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:24.289704+00:00",
+      "scrapedAt": "2026-12-10T00:07:44.211413+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "fff1c12236eb",
@@ -551,9 +551,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:24.300818+00:00",
+      "scrapedAt": "2026-12-10T00:07:44.226557+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "1864aa15bbb2",
@@ -565,9 +565,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:24.312247+00:00",
+      "scrapedAt": "2026-12-10T00:07:44.242256+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "1c2afa1323c0",
@@ -579,9 +579,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:24.323537+00:00",
+      "scrapedAt": "2026-12-10T00:07:44.257396+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "ce04ad6c7741",
@@ -593,9 +593,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:27.932273+00:00",
+      "scrapedAt": "2026-12-10T00:07:47.485000+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "dcc0cab993c9",
@@ -607,9 +607,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:27.943758+00:00",
+      "scrapedAt": "2026-12-10T00:07:47.500401+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "c7454917d7ca",
@@ -621,9 +621,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:27.954257+00:00",
+      "scrapedAt": "2026-12-10T00:07:47.515079+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "88ea23e786af",
@@ -635,9 +635,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:27.965987+00:00",
+      "scrapedAt": "2026-12-10T00:07:47.530334+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "2f9c69165d18",
@@ -649,9 +649,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:27.977152+00:00",
+      "scrapedAt": "2026-12-10T00:07:47.545283+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "7ddeecfe72b0",
@@ -663,9 +663,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:27.999482+00:00",
+      "scrapedAt": "2026-12-10T00:07:47.575681+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "6ac3ad6ee662",
@@ -677,9 +677,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:28.010373+00:00",
+      "scrapedAt": "2026-12-10T00:07:47.590359+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "24a1014763b1",
@@ -691,9 +691,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:28.021397+00:00",
+      "scrapedAt": "2026-12-10T00:07:47.605173+00:00",
       "firstSeenDate": "2026-10-27",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "3d5c3f0005dd",
@@ -705,9 +705,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:28.032485+00:00",
+      "scrapedAt": "2026-12-10T00:07:47.619951+00:00",
       "firstSeenDate": "2026-10-27",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "516a24cfcac2",
@@ -719,9 +719,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:32.063256+00:00",
+      "scrapedAt": "2026-12-10T00:07:51.142114+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "0931031dc17e",
@@ -733,9 +733,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:32.075529+00:00",
+      "scrapedAt": "2026-12-10T00:07:51.158188+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "52327925a08e",
@@ -747,9 +747,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:32.087047+00:00",
+      "scrapedAt": "2026-12-10T00:07:51.173665+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "0cf9fc103b47",
@@ -761,9 +761,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:32.098090+00:00",
+      "scrapedAt": "2026-12-10T00:07:51.189217+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "6051c86606e6",
@@ -775,9 +775,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:32.108713+00:00",
+      "scrapedAt": "2026-12-10T00:07:51.204838+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "d624a4e3f4fd",
@@ -789,9 +789,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:32.119713+00:00",
+      "scrapedAt": "2026-12-10T00:07:51.220839+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "a765dd83e75d",
@@ -803,9 +803,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:32.130622+00:00",
+      "scrapedAt": "2026-12-10T00:07:51.236528+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "6e15f7a427a3",
@@ -817,9 +817,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:32.141540+00:00",
+      "scrapedAt": "2026-12-10T00:07:51.251960+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "093c9d1d70d2",
@@ -831,9 +831,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:32.152370+00:00",
+      "scrapedAt": "2026-12-10T00:07:51.267402+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "e68b1dd4d9c1",
@@ -845,9 +845,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:32.163420+00:00",
+      "scrapedAt": "2026-12-10T00:07:51.282627+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "d32e4aa5f8e5",
@@ -859,9 +859,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:36.332107+00:00",
+      "scrapedAt": "2026-12-10T00:07:55.025082+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "d2922161d2d9",
@@ -873,9 +873,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:36.343259+00:00",
+      "scrapedAt": "2026-12-10T00:07:55.040993+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "688c2c97ddf3",
@@ -887,9 +887,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:36.353965+00:00",
+      "scrapedAt": "2026-12-10T00:07:55.056754+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "f995cfe68d59",
@@ -901,9 +901,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:36.374542+00:00",
+      "scrapedAt": "2026-12-10T00:07:55.072348+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "02ab2f0cf3bb",
@@ -915,9 +915,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:36.385436+00:00",
+      "scrapedAt": "2026-12-10T00:07:55.087780+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "2257ce7d755a",
@@ -929,9 +929,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:36.407985+00:00",
+      "scrapedAt": "2026-12-10T00:07:55.119662+00:00",
       "firstSeenDate": "2026-10-02",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "979d25863da7",
@@ -943,9 +943,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:36.419095+00:00",
+      "scrapedAt": "2026-12-10T00:07:55.135468+00:00",
       "firstSeenDate": "2026-10-02",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "c32cd04bc3cf",
@@ -957,9 +957,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:36.430114+00:00",
+      "scrapedAt": "2026-12-10T00:07:55.150719+00:00",
       "firstSeenDate": "2026-10-05",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "8a893a28b843",
@@ -971,9 +971,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:36.441049+00:00",
+      "scrapedAt": "2026-12-10T00:07:55.167175+00:00",
       "firstSeenDate": "2026-12-08",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "7b7f6aec03b2",
@@ -985,9 +985,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:41.968332+00:00",
+      "scrapedAt": "2026-12-10T00:08:00.052468+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "ed92dfde98b6",
@@ -999,9 +999,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:41.980730+00:00",
+      "scrapedAt": "2026-12-10T00:08:00.069113+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "8c55ee77d3cc",
@@ -1013,9 +1013,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:41.991308+00:00",
+      "scrapedAt": "2026-12-10T00:08:00.084475+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "e08b28417a41",
@@ -1027,9 +1027,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:42.012162+00:00",
+      "scrapedAt": "2026-12-10T00:08:00.110921+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "eb8b45d919ab",
@@ -1041,9 +1041,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:42.023309+00:00",
+      "scrapedAt": "2026-12-10T00:08:00.126153+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "1774dd529480",
@@ -1055,9 +1055,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:42.034516+00:00",
+      "scrapedAt": "2026-12-10T00:08:00.142718+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "cb50699c9d4c",
@@ -1069,9 +1069,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:42.045492+00:00",
+      "scrapedAt": "2026-12-10T00:08:00.158320+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "1d862af1de6a",
@@ -1083,9 +1083,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:42.056620+00:00",
+      "scrapedAt": "2026-12-10T00:08:00.173877+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "71d62e7f1ca5",
@@ -1097,9 +1097,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:42.068088+00:00",
+      "scrapedAt": "2026-12-10T00:08:00.190227+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "bc4550462826",
@@ -1111,9 +1111,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:42.079335+00:00",
+      "scrapedAt": "2026-12-10T00:08:00.206134+00:00",
       "firstSeenDate": "2026-11-24",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "b8a734c6d48d",
@@ -1125,9 +1125,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:44.303434+00:00",
+      "scrapedAt": "2026-12-10T00:08:02.215775+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "929083732d7e",
@@ -1139,9 +1139,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:44.315166+00:00",
+      "scrapedAt": "2026-12-10T00:08:02.231872+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "aa29737157d7",
@@ -1153,9 +1153,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:44.326348+00:00",
+      "scrapedAt": "2026-12-10T00:08:02.257780+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "60992fc4300c",
@@ -1167,9 +1167,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:44.337416+00:00",
+      "scrapedAt": "2026-12-10T00:08:02.273692+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "09b061e1c4a8",
@@ -1181,9 +1181,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:44.348416+00:00",
+      "scrapedAt": "2026-12-10T00:08:02.288495+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "e3d8a770a043",
@@ -1195,9 +1195,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:44.359722+00:00",
+      "scrapedAt": "2026-12-10T00:08:02.304244+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "6a1ed76dc1b9",
@@ -1209,9 +1209,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:44.371504+00:00",
+      "scrapedAt": "2026-12-10T00:08:02.322573+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "6106835cd051",
@@ -1223,9 +1223,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:44.382946+00:00",
+      "scrapedAt": "2026-12-10T00:08:02.338578+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "2b56c0a835d0",
@@ -1237,9 +1237,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:44.393933+00:00",
+      "scrapedAt": "2026-12-10T00:08:02.353374+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "194a65d7525c",
@@ -1251,9 +1251,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:44.404709+00:00",
+      "scrapedAt": "2026-12-10T00:08:02.368341+00:00",
       "firstSeenDate": "2026-12-04",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "0a6087ad0dd9",
@@ -1265,9 +1265,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:47.928037+00:00",
+      "scrapedAt": "2026-12-10T00:08:05.397066+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "f987ce640b72",
@@ -1279,9 +1279,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:47.939428+00:00",
+      "scrapedAt": "2026-12-10T00:08:05.413152+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "09f6e79715d7",
@@ -1293,9 +1293,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:47.952353+00:00",
+      "scrapedAt": "2026-12-10T00:08:05.431098+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "6c134e09436c",
@@ -1307,9 +1307,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:47.963061+00:00",
+      "scrapedAt": "2026-12-10T00:08:05.446380+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "fa0b7e82b46b",
@@ -1321,9 +1321,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:47.974348+00:00",
+      "scrapedAt": "2026-12-10T00:08:05.462286+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "53fc00b5d30f",
@@ -1335,9 +1335,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:47.985320+00:00",
+      "scrapedAt": "2026-12-10T00:08:05.477912+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "1e2f5aca58ba",
@@ -1349,9 +1349,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:48.006900+00:00",
+      "scrapedAt": "2026-12-10T00:08:05.522660+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "1a9ea5a1b627",
@@ -1363,9 +1363,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:48.017638+00:00",
+      "scrapedAt": "2026-12-10T00:08:05.538241+00:00",
       "firstSeenDate": "2026-10-28",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "025902db0995",
@@ -1377,9 +1377,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:48.028736+00:00",
+      "scrapedAt": "2026-12-10T00:08:05.553101+00:00",
       "firstSeenDate": "2026-11-30",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "36ff09389e26",
@@ -1391,9 +1391,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:53.645393+00:00",
+      "scrapedAt": "2026-12-10T00:08:09.209514+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "9746b29a48a3",
@@ -1405,9 +1405,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:53.657748+00:00",
+      "scrapedAt": "2026-12-10T00:08:09.236615+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "0576ce2f6d59",
@@ -1419,9 +1419,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:53.668962+00:00",
+      "scrapedAt": "2026-12-10T00:08:09.255078+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "6c775810029e",
@@ -1433,9 +1433,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:53.679751+00:00",
+      "scrapedAt": "2026-12-10T00:08:09.270287+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "049d3fa0a59d",
@@ -1447,9 +1447,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:53.690625+00:00",
+      "scrapedAt": "2026-12-10T00:08:09.285916+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "b1ee7c4aca15",
@@ -1461,9 +1461,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:53.701318+00:00",
+      "scrapedAt": "2026-12-10T00:08:09.300340+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "e31506c06490",
@@ -1475,9 +1475,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:53.711719+00:00",
+      "scrapedAt": "2026-12-10T00:08:09.315583+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "8fb7224c2942",
@@ -1489,9 +1489,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:53.722914+00:00",
+      "scrapedAt": "2026-12-10T00:08:09.331297+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "e20f142ac8c5",
@@ -1503,9 +1503,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:53.733441+00:00",
+      "scrapedAt": "2026-12-10T00:08:09.346314+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "3147cc1dab8b",
@@ -1517,9 +1517,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:53.744272+00:00",
+      "scrapedAt": "2026-12-10T00:08:09.361256+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "178f60cd95a2",
@@ -1531,9 +1531,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:58.086966+00:00",
+      "scrapedAt": "2026-12-10T00:08:13.484680+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "3d7a691d8fdb",
@@ -1545,9 +1545,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:58.098114+00:00",
+      "scrapedAt": "2026-12-10T00:08:13.500466+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "7cc4d97253b8",
@@ -1559,9 +1559,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:58.108980+00:00",
+      "scrapedAt": "2026-12-10T00:08:13.515004+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "987dfd772db2",
@@ -1573,9 +1573,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:58.119912+00:00",
+      "scrapedAt": "2026-12-10T00:08:13.530702+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "ea4e1057a71b",
@@ -1587,9 +1587,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:58.130567+00:00",
+      "scrapedAt": "2026-12-10T00:08:13.545821+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "f921230fcdd0",
@@ -1601,9 +1601,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:58.142018+00:00",
+      "scrapedAt": "2026-12-10T00:08:13.561318+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "df77fe96172f",
@@ -1615,9 +1615,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:58.152521+00:00",
+      "scrapedAt": "2026-12-10T00:08:13.576078+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "6c3c4c45b29e",
@@ -1629,9 +1629,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:58.163353+00:00",
+      "scrapedAt": "2026-12-10T00:08:13.591400+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "bb4ca13e70aa",
@@ -1643,9 +1643,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:58.173963+00:00",
+      "scrapedAt": "2026-12-10T00:08:13.606670+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "567533220dfe",
@@ -1657,9 +1657,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:24:58.184702+00:00",
+      "scrapedAt": "2026-12-10T00:08:13.621156+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "b3118c91c4aa",
@@ -1671,9 +1671,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:03.578254+00:00",
+      "scrapedAt": "2026-12-10T00:08:18.725965+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "30f1deaea51f",
@@ -1685,9 +1685,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:03.589442+00:00",
+      "scrapedAt": "2026-12-10T00:08:18.742306+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "c8782d49588e",
@@ -1699,9 +1699,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:03.613362+00:00",
+      "scrapedAt": "2026-12-10T00:08:18.758575+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "2e4984e78904",
@@ -1713,9 +1713,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:03.624514+00:00",
+      "scrapedAt": "2026-12-10T00:08:18.784447+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "91aa7f4d8106",
@@ -1727,9 +1727,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:03.635305+00:00",
+      "scrapedAt": "2026-12-10T00:08:18.800634+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "54c25d052760",
@@ -1741,9 +1741,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:03.646058+00:00",
+      "scrapedAt": "2026-12-10T00:08:18.815665+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "63c2fb8fa513",
@@ -1755,9 +1755,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:03.657108+00:00",
+      "scrapedAt": "2026-12-10T00:08:18.831792+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "e8e92b3bcc6c",
@@ -1769,9 +1769,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:03.667892+00:00",
+      "scrapedAt": "2026-12-10T00:08:18.847283+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "c870828d57fa",
@@ -1783,9 +1783,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:03.678871+00:00",
+      "scrapedAt": "2026-12-10T00:08:18.862190+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "49613d56cad4",
@@ -1797,9 +1797,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:03.689582+00:00",
+      "scrapedAt": "2026-12-10T00:08:18.877858+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "22d41b3bbfeb",
@@ -1811,9 +1811,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:07.080620+00:00",
+      "scrapedAt": "2026-12-10T00:08:22.157614+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "5bfc668ad47a",
@@ -1825,9 +1825,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:07.091494+00:00",
+      "scrapedAt": "2026-12-10T00:08:22.173410+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "789ac90dc9a4",
@@ -1839,9 +1839,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:07.102618+00:00",
+      "scrapedAt": "2026-12-10T00:08:22.189003+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "68ef52dee4c2",
@@ -1853,9 +1853,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:07.113511+00:00",
+      "scrapedAt": "2026-12-10T00:08:22.204018+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "709c8662b3d7",
@@ -1867,9 +1867,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:07.124507+00:00",
+      "scrapedAt": "2026-12-10T00:08:22.220261+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "62830f130512",
@@ -1881,9 +1881,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:07.135458+00:00",
+      "scrapedAt": "2026-12-10T00:08:22.235637+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "104477e41c48",
@@ -1895,9 +1895,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:07.146210+00:00",
+      "scrapedAt": "2026-12-10T00:08:22.251006+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "114eab48425b",
@@ -1909,9 +1909,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:07.157817+00:00",
+      "scrapedAt": "2026-12-10T00:08:22.267393+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "7794c2afd7a2",
@@ -1923,9 +1923,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:07.168496+00:00",
+      "scrapedAt": "2026-12-10T00:08:22.282510+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "217d6308ed41",
@@ -1937,9 +1937,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:07.179275+00:00",
+      "scrapedAt": "2026-12-10T00:08:22.298156+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "bdbf2facf3f5",
@@ -1951,9 +1951,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:09.890271+00:00",
+      "scrapedAt": "2026-12-10T00:08:24.938904+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "675cfeeebc0f",
@@ -1965,9 +1965,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:09.900633+00:00",
+      "scrapedAt": "2026-12-10T00:08:24.954612+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "5688c8600cdf",
@@ -1979,9 +1979,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:09.911213+00:00",
+      "scrapedAt": "2026-12-10T00:08:24.970120+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "210b53a98dbb",
@@ -1993,9 +1993,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:09.922531+00:00",
+      "scrapedAt": "2026-12-10T00:08:24.986342+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "8e1778d98055",
@@ -2007,9 +2007,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:09.933421+00:00",
+      "scrapedAt": "2026-12-10T00:08:25.002275+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "f2adfa5a1ad4",
@@ -2021,9 +2021,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:09.944169+00:00",
+      "scrapedAt": "2026-12-10T00:08:25.018222+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "27def0da316c",
@@ -2035,9 +2035,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:09.954478+00:00",
+      "scrapedAt": "2026-12-10T00:08:25.033530+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "b932d8248152",
@@ -2049,9 +2049,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:09.964895+00:00",
+      "scrapedAt": "2026-12-10T00:08:25.049299+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "da3b9cef99cd",
@@ -2063,9 +2063,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:09.975544+00:00",
+      "scrapedAt": "2026-12-10T00:08:25.064776+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "46f045b39ef0",
@@ -2077,9 +2077,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:09.986693+00:00",
+      "scrapedAt": "2026-12-10T00:08:25.080562+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "e14e49f2357f",
@@ -2091,9 +2091,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:14.188837+00:00",
+      "scrapedAt": "2026-12-10T00:08:29.176752+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "43aaebdc2ec3",
@@ -2105,9 +2105,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:14.199638+00:00",
+      "scrapedAt": "2026-12-10T00:08:29.192256+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "232a7607b8bc",
@@ -2119,9 +2119,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:14.225489+00:00",
+      "scrapedAt": "2026-12-10T00:08:29.207847+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "9d19c08b8e8d",
@@ -2133,9 +2133,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:14.236182+00:00",
+      "scrapedAt": "2026-12-10T00:08:29.222679+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "5132505edbc1",
@@ -2147,9 +2147,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:14.247424+00:00",
+      "scrapedAt": "2026-12-10T00:08:29.238015+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "7b62149e8b12",
@@ -2161,9 +2161,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:14.258013+00:00",
+      "scrapedAt": "2026-12-10T00:08:29.253638+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "719500b473e8",
@@ -2175,9 +2175,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:14.268364+00:00",
+      "scrapedAt": "2026-12-10T00:08:29.268687+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "44bc4f55be01",
@@ -2189,9 +2189,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:14.278818+00:00",
+      "scrapedAt": "2026-12-10T00:08:29.283580+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "7264781f474d",
@@ -2203,9 +2203,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:14.289813+00:00",
+      "scrapedAt": "2026-12-10T00:08:29.298584+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "b77af58650ba",
@@ -2217,9 +2217,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:14.301010+00:00",
+      "scrapedAt": "2026-12-10T00:08:29.329146+00:00",
       "firstSeenDate": "2026-09-30",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "12102134db74",
@@ -2231,9 +2231,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:16.208949+00:00",
+      "scrapedAt": "2026-12-10T00:08:31.221292+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "cb9f4b3e2ee5",
@@ -2245,9 +2245,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:16.220074+00:00",
+      "scrapedAt": "2026-12-10T00:08:31.236496+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "7d2b19405015",
@@ -2259,9 +2259,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:16.231486+00:00",
+      "scrapedAt": "2026-12-10T00:08:31.251565+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "ae767fe2c0f9",
@@ -2273,9 +2273,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:16.242003+00:00",
+      "scrapedAt": "2026-12-10T00:08:31.266947+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "f15ff8b62e4e",
@@ -2287,9 +2287,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:16.252309+00:00",
+      "scrapedAt": "2026-12-10T00:08:31.282946+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "4c65125f03e3",
@@ -2301,9 +2301,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:16.277210+00:00",
+      "scrapedAt": "2026-12-10T00:08:31.297589+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "3fc140500890",
@@ -2315,9 +2315,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:16.288530+00:00",
+      "scrapedAt": "2026-12-10T00:08:31.313154+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "0401099df9e0",
@@ -2329,9 +2329,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:16.299553+00:00",
+      "scrapedAt": "2026-12-10T00:08:31.329044+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "d47c623cf520",
@@ -2343,9 +2343,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:16.310182+00:00",
+      "scrapedAt": "2026-12-10T00:08:31.344132+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "c6c0000a1c48",
@@ -2357,9 +2357,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:16.321306+00:00",
+      "scrapedAt": "2026-12-10T00:08:31.359033+00:00",
       "firstSeenDate": "2026-10-22",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "5d9bd55a07bb",
@@ -2371,9 +2371,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:20.977175+00:00",
+      "scrapedAt": "2026-12-10T00:08:35.657779+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "c52f60595151",
@@ -2385,9 +2385,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:20.988217+00:00",
+      "scrapedAt": "2026-12-10T00:08:35.673635+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "3a219fdc8601",
@@ -2399,9 +2399,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:20.998447+00:00",
+      "scrapedAt": "2026-12-10T00:08:35.688918+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "9ce98a86812b",
@@ -2413,9 +2413,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:21.009191+00:00",
+      "scrapedAt": "2026-12-10T00:08:35.703932+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "140d1e81f0c8",
@@ -2427,9 +2427,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:21.062246+00:00",
+      "scrapedAt": "2026-12-10T00:08:35.777974+00:00",
       "firstSeenDate": "2026-10-29",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "f171eb422321",
@@ -2441,9 +2441,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:21.073575+00:00",
+      "scrapedAt": "2026-12-10T00:08:35.793200+00:00",
       "firstSeenDate": "2026-11-25",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "89fe0d9df33e",
@@ -2455,9 +2455,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:26.606698+00:00",
+      "scrapedAt": "2026-12-10T00:08:41.274385+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "a2f0421d07b1",
@@ -2469,9 +2469,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:26.618017+00:00",
+      "scrapedAt": "2026-12-10T00:08:41.289548+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "9ce7e7cf033f",
@@ -2483,9 +2483,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:26.639555+00:00",
+      "scrapedAt": "2026-12-10T00:08:41.304415+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "d86766ff6e6d",
@@ -2497,9 +2497,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:26.650102+00:00",
+      "scrapedAt": "2026-12-10T00:08:41.318494+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "3fa4b7d1b226",
@@ -2511,9 +2511,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:26.660937+00:00",
+      "scrapedAt": "2026-12-10T00:08:41.332881+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "f9cc000ce6bb",
@@ -2525,9 +2525,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:26.671881+00:00",
+      "scrapedAt": "2026-12-10T00:08:41.347538+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "462e1b3e939d",
@@ -2539,9 +2539,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:26.682787+00:00",
+      "scrapedAt": "2026-12-10T00:08:41.361771+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "b20c9df3cd28",
@@ -2553,9 +2553,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:26.693178+00:00",
+      "scrapedAt": "2026-12-10T00:08:41.377126+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "82e19e105ba0",
@@ -2567,9 +2567,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:26.703884+00:00",
+      "scrapedAt": "2026-12-10T00:08:41.391498+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "c6c775208e4f",
@@ -2581,9 +2581,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:26.714444+00:00",
+      "scrapedAt": "2026-12-10T00:08:41.405850+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "73a886899915",
@@ -2595,9 +2595,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:30.060802+00:00",
+      "scrapedAt": "2026-12-10T00:08:44.781686+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "c100dcb3baa8",
@@ -2609,9 +2609,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:30.071392+00:00",
+      "scrapedAt": "2026-12-10T00:08:44.796555+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "310ce5c821d6",
@@ -2623,9 +2623,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:30.081866+00:00",
+      "scrapedAt": "2026-12-10T00:08:44.810859+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "750fb114f35e",
@@ -2637,9 +2637,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:30.092778+00:00",
+      "scrapedAt": "2026-12-10T00:08:44.825496+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "41f23b0e1fd2",
@@ -2651,9 +2651,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:30.104498+00:00",
+      "scrapedAt": "2026-12-10T00:08:44.840611+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "c0e4b1e3fdb3",
@@ -2665,9 +2665,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:30.115400+00:00",
+      "scrapedAt": "2026-12-10T00:08:44.855960+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "a66182e9556b",
@@ -2679,9 +2679,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:30.126754+00:00",
+      "scrapedAt": "2026-12-10T00:08:44.872266+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "ff22fc3dddaf",
@@ -2693,9 +2693,793 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:30.137215+00:00",
+      "scrapedAt": "2026-12-10T00:08:44.887734+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "9425a6f8bb78",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "T VENTURES LLC",
+      "address": "2303 W MCCORMICK AVE, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:44.902518+00:00",
+      "firstSeenDate": "2026-09-15",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "aecbabce96c9",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "T VENTURES LLC",
+      "address": "517 N MOUNT CARMEL AVE, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:44.917306+00:00",
+      "firstSeenDate": "2026-12-09",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "14088221465b",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "U S OF A",
+      "address": "5500 E KELLOGG ST, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:47.886938+00:00",
+      "firstSeenDate": "2026-09-01",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "166637f668a0",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "UBERT JOHN S & LINDA LIES",
+      "address": "1051 N AKSARBEN CT, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:47.901859+00:00",
+      "firstSeenDate": "2026-07-03",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "0225799017bb",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "UBERT JOSEPH A & MARY A",
+      "address": "10809 W SHADE ST, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:47.917053+00:00",
+      "firstSeenDate": "2026-09-01",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "397330c4ea01",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "UDOUDO ANTHONY W",
+      "address": "1748 N POPLAR AVE, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:47.932550+00:00",
+      "firstSeenDate": "2026-07-03",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "bda71c9f789e",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "UDOUDO ANTHONY W",
+      "address": "2031 E RANDOM RD, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:47.947308+00:00",
+      "firstSeenDate": "2026-07-03",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "baae1c9b1114",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "UHLIG DORIS J REV TR",
+      "address": "1342 N ESTATE CT, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:47.962069+00:00",
+      "firstSeenDate": "2026-09-01",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "ca9ee834b615",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "UHLIK PHIL &/OR MARTIN & MIKE WILKES",
+      "address": "13709 E DEERFIELD TRL, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:47.977320+00:00",
+      "firstSeenDate": "2026-09-01",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "b33eec2fcea9",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "UHLS RONALD E",
+      "address": "831 S DODGE AVE, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:47.991892+00:00",
+      "firstSeenDate": "2026-07-03",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "5a8e95be6353",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "UHLS RONALD E JR",
+      "address": "831 S DODGE AVE, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:48.007443+00:00",
+      "firstSeenDate": "2026-07-03",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "846d3275865d",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "UKENA ANTHONY V SR",
+      "address": "5317 S SKYLINE, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:48.022616+00:00",
+      "firstSeenDate": "2026-10-08",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "51541b0dce01",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "VACTOR TIMOTHY J B",
+      "address": "816 S TODD CIR, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:51.036931+00:00",
+      "firstSeenDate": "2026-07-03",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "491aae99c084",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "VADEN CHANELLE & MARGARET JAMES",
+      "address": "611 N RAINBOW LAKE RD, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:51.052129+00:00",
+      "firstSeenDate": "2026-09-01",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "3392e2837ce5",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "VAL-MEJIAS JESUS E & LYDIA N",
+      "address": "8318 E CHAMPIONS CT, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:51.067176+00:00",
+      "firstSeenDate": "2026-09-01",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "249f80d94600",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "VALDEZ ANGEL & CANDELARIA",
+      "address": "2029 N PARK PL, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:51.081790+00:00",
+      "firstSeenDate": "2026-07-03",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "710d806d94cd",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "VALDEZ IRMA & LUIS E",
+      "address": "3021 W UNIVERSITY AVE, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:51.097027+00:00",
+      "firstSeenDate": "2026-09-01",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "0a000a4b04e9",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "VALDEZ RAQUELINA J VERDIN",
+      "address": "2419 N ARKANSAS AVE, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:51.111940+00:00",
+      "firstSeenDate": "2026-09-01",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "ee96976ce59c",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "VALDEZ SAMUEL JR & EVANDELINE",
+      "address": "7716 S IDA AVE, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:51.127074+00:00",
+      "firstSeenDate": "2026-07-03",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "5007409c82b4",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "VALDEZ SAMUEL JR OR EVANGELINE",
+      "address": "7716 S IDA AVE, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:51.142344+00:00",
+      "firstSeenDate": "2026-07-03",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "585db67ceeb0",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "VALDIVIA JOSE DIAZ",
+      "address": "1727 S, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:51.158040+00:00",
+      "firstSeenDate": "2026-10-27",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "9cb255c01db0",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "VALDOIS ERNEST K",
+      "address": "1302 E MACARTHUR RD, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:51.172407+00:00",
+      "firstSeenDate": "2026-11-19",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "e29aba7cee24",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "W & W DENTAL LAB",
+      "address": "3455 W 13TH ST N, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:56.355378+00:00",
+      "firstSeenDate": "2026-07-03",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "fc90692fcdc7",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "W B CONSTRUCTION LLC",
+      "address": "",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:56.370968+00:00",
+      "firstSeenDate": "2026-07-03",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "499af0adb15d",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "W HOMES LLC",
+      "address": "2530 N GREENLEAF CT, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:56.386314+00:00",
+      "firstSeenDate": "2026-09-01",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "edebaadade8a",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "W HOMES LLC",
+      "address": "4917 W CALVERT ST, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:56.401585+00:00",
+      "firstSeenDate": "2026-09-01",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "a0ccc24b4911",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "W HOUSE LLC",
+      "address": "776 N WEST ST, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:56.416619+00:00",
+      "firstSeenDate": "2026-09-01",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "e4cb82dd20a5",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "WAALKES JEFFREY T & ANNA J",
+      "address": "BEG 669 FT W SE COR SE1/4 TH N 669.11 FT W 20 FT SELY 669.41 FT M-L TO BEG EXC S 40 FT FOR RD. SEC 17-25-2E, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:56.431726+00:00",
+      "firstSeenDate": "2026-07-03",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "d5859cf6c2ed",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "WADE TOMMY L ETUX",
+      "address": "1737 S WOODLAWN BLVD, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:56.446518+00:00",
+      "firstSeenDate": "2026-09-10",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "05170b16b4c0",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "WAGES JAMES L",
+      "address": "3342 N COOLIDGE AVE, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:56.461264+00:00",
+      "firstSeenDate": "2026-09-10",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "8ca8e45dd453",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "WAGHER ROBERT V & CAROLYN S",
+      "address": "3258 S EXCHANGE PL, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:56.476631+00:00",
+      "firstSeenDate": "2026-09-10",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "c63a8d5c73a7",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "WAGNER IRENE K",
+      "address": "2812 E MENLO DR, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:56.491978+00:00",
+      "firstSeenDate": "2026-09-10",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "1681dc4ebe1a",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "XEUNXOM VEOMANY",
+      "address": "2201 E MACARTHUR RD, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:58.135343+00:00",
+      "firstSeenDate": "2026-07-03",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "0c2965cb762e",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "XILOJ MAXINE CRYSTAL",
+      "address": "2109 E MENLO DR, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:58.150360+00:00",
+      "firstSeenDate": "2026-09-01",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "0c45e9e48b89",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "XK HANDYMAN SERVICES LLC",
+      "address": "840 N GILMAN AVE, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:58.180900+00:00",
+      "firstSeenDate": "2026-09-01",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "7fe7ab172798",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "XOM MARKET",
+      "address": "3363 E 47TH ST S, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:08:58.196131+00:00",
+      "firstSeenDate": "2026-07-03",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "cb82353485c1",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "YACHT SEASON LLC",
+      "address": "123 S BALTIMORE AVE DERBY, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:09:00.134851+00:00",
+      "firstSeenDate": "2026-09-01",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "21d2b65f497d",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "YAEGER DORA LEA",
+      "address": "455 S MAPLE LN, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:09:00.151281+00:00",
+      "firstSeenDate": "2026-07-03",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "3cb7781e0e6a",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "YAGER GARY L & LORRI L",
+      "address": "31711 W HARRY, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:09:00.166397+00:00",
+      "firstSeenDate": "2026-07-03",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "9b92d3b57273",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "YAKSHAW RONALD A",
+      "address": "10 N BROOKFIELD DR EASTBOROUGH, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:09:00.181427+00:00",
+      "firstSeenDate": "2026-09-01",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "df9db0417db0",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "YAKSHAW RONALD A",
+      "address": "29940 W 71ST ST S, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:09:00.196135+00:00",
+      "firstSeenDate": "2026-09-01",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "544ad51945cb",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "YANEZ BRENDA Y",
+      "address": "1246 N POPLAR AVE, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:09:00.212860+00:00",
+      "firstSeenDate": "2026-07-03",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "121fe32519d1",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "YANEZ CRUZ YVETTE",
+      "address": "126 W ALEY WAY, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:09:00.227871+00:00",
+      "firstSeenDate": "2026-09-01",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "dd61e8b93a95",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "YANEZ CRUZ YVETTE",
+      "address": "LOTS 171-172 NORTH LAWN ADD., Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:09:00.243274+00:00",
+      "firstSeenDate": "2026-07-03",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "26da70e13ded",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "YANEZ SAMI",
+      "address": "4979 S CEDARDALE AVE, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:09:00.258948+00:00",
+      "firstSeenDate": "2026-09-11",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "54dcba550761",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "YANEZ SAMI",
+      "address": "4988 S CEDARDALE AVE, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:09:00.274118+00:00",
+      "firstSeenDate": "2026-11-25",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "6e95065d953a",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "Z CORP LOGISTICS INC",
+      "address": "229 S GRAND MERE CT, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:09:01.938218+00:00",
+      "firstSeenDate": "2026-07-03",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "69d41b979cca",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "Z TAYLOR ENTERPRISES LLC",
+      "address": "120 W 2ND AVE CHENEY, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:09:01.954176+00:00",
+      "firstSeenDate": "2026-09-01",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "2d03f0b406c1",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "Z TAYLOR ENTERPRISES LLC",
+      "address": "1430 S DODGE AVE, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:09:01.968848+00:00",
+      "firstSeenDate": "2026-09-01",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "529ba2df0e7a",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "Z TAYLOR ENTERPRISES LLC",
+      "address": "1622 S MARTINSON AVE, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:09:01.983905+00:00",
+      "firstSeenDate": "2026-09-01",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "25d15736a6b7",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "Z TAYLOR ENTERPRISES LLC",
+      "address": "1914 S BONN AVE, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:09:01.999430+00:00",
+      "firstSeenDate": "2026-09-01",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "017f27b05d99",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "Z TAYLOR ENTERPRISES LLC",
+      "address": "1920 S BONN AVE, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:09:02.014790+00:00",
+      "firstSeenDate": "2026-09-01",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "cb6e71fd03a5",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "Z TAYLOR ENTERPRISES LLC",
+      "address": "214 W 5TH ST VALLEY CENTER, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:09:02.029969+00:00",
+      "firstSeenDate": "2026-09-01",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "e5bb2772a809",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "Z TAYLOR ENTERPRISES LLC",
+      "address": "3133 W DORA ST, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:09:02.045196+00:00",
+      "firstSeenDate": "2026-09-01",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "d61a478b462f",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "Z TAYLOR ENTERPRISES LLC",
+      "address": "4508 S CHERRY AVE, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:09:02.060012+00:00",
+      "firstSeenDate": "2026-09-01",
+      "lastSeenDate": "2026-12-09"
+    },
+    {
+      "id": "52b741c35a6e",
+      "county": "sedgwick",
+      "type": "tax-delinquent",
+      "owner": "ZACHARE JOSEPH L",
+      "address": "602 E MACARTHUR RD, Wichita KS",
+      "amount": null,
+      "filingDate": null,
+      "caseNumber": null,
+      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
+      "scrapedAt": "2026-12-10T00:09:02.075589+00:00",
+      "firstSeenDate": "2026-07-03",
+      "lastSeenDate": "2026-12-09"
     },
     {
       "id": "9dc5a0547409",
@@ -2709,776 +3493,6 @@
       "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
       "scrapedAt": "2026-12-08T21:25:30.147787+00:00",
       "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "9425a6f8bb78",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "T VENTURES LLC",
-      "address": "2303 W MCCORMICK AVE, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:30.158396+00:00",
-      "firstSeenDate": "2026-09-15",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "14088221465b",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "U S OF A",
-      "address": "5500 E KELLOGG ST, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:33.564925+00:00",
-      "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "166637f668a0",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "UBERT JOHN S & LINDA LIES",
-      "address": "1051 N AKSARBEN CT, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:33.576122+00:00",
-      "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "0225799017bb",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "UBERT JOSEPH A & MARY A",
-      "address": "10809 W SHADE ST, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:33.587250+00:00",
-      "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "397330c4ea01",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "UDOUDO ANTHONY W",
-      "address": "1748 N POPLAR AVE, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:33.598363+00:00",
-      "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "bda71c9f789e",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "UDOUDO ANTHONY W",
-      "address": "2031 E RANDOM RD, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:33.609554+00:00",
-      "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "baae1c9b1114",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "UHLIG DORIS J REV TR",
-      "address": "1342 N ESTATE CT, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:33.620559+00:00",
-      "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "ca9ee834b615",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "UHLIK PHIL &/OR MARTIN & MIKE WILKES",
-      "address": "13709 E DEERFIELD TRL, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:33.631481+00:00",
-      "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "b33eec2fcea9",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "UHLS RONALD E",
-      "address": "831 S DODGE AVE, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:33.642332+00:00",
-      "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "5a8e95be6353",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "UHLS RONALD E JR",
-      "address": "831 S DODGE AVE, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:33.653070+00:00",
-      "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "846d3275865d",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "UKENA ANTHONY V SR",
-      "address": "5317 S SKYLINE, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:33.663776+00:00",
-      "firstSeenDate": "2026-10-08",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "51541b0dce01",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "VACTOR TIMOTHY J B",
-      "address": "816 S TODD CIR, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:37.079834+00:00",
-      "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "491aae99c084",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "VADEN CHANELLE & MARGARET JAMES",
-      "address": "611 N RAINBOW LAKE RD, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:37.090272+00:00",
-      "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "3392e2837ce5",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "VAL-MEJIAS JESUS E & LYDIA N",
-      "address": "8318 E CHAMPIONS CT, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:37.101290+00:00",
-      "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "249f80d94600",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "VALDEZ ANGEL & CANDELARIA",
-      "address": "2029 N PARK PL, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:37.112228+00:00",
-      "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "710d806d94cd",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "VALDEZ IRMA & LUIS E",
-      "address": "3021 W UNIVERSITY AVE, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:37.122999+00:00",
-      "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "0a000a4b04e9",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "VALDEZ RAQUELINA J VERDIN",
-      "address": "2419 N ARKANSAS AVE, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:37.133598+00:00",
-      "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "ee96976ce59c",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "VALDEZ SAMUEL JR & EVANDELINE",
-      "address": "7716 S IDA AVE, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:37.144469+00:00",
-      "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "5007409c82b4",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "VALDEZ SAMUEL JR OR EVANGELINE",
-      "address": "7716 S IDA AVE, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:37.155219+00:00",
-      "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "585db67ceeb0",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "VALDIVIA JOSE DIAZ",
-      "address": "1727 S, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:37.165639+00:00",
-      "firstSeenDate": "2026-10-27",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "9cb255c01db0",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "VALDOIS ERNEST K",
-      "address": "1302 E MACARTHUR RD, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:37.176576+00:00",
-      "firstSeenDate": "2026-11-19",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "e29aba7cee24",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "W & W DENTAL LAB",
-      "address": "3455 W 13TH ST N, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:43.532821+00:00",
-      "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "fc90692fcdc7",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "W B CONSTRUCTION LLC",
-      "address": "",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:43.544484+00:00",
-      "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "499af0adb15d",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "W HOMES LLC",
-      "address": "2530 N GREENLEAF CT, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:43.555527+00:00",
-      "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "edebaadade8a",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "W HOMES LLC",
-      "address": "4917 W CALVERT ST, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:43.566179+00:00",
-      "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "a0ccc24b4911",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "W HOUSE LLC",
-      "address": "776 N WEST ST, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:43.576914+00:00",
-      "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "e4cb82dd20a5",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "WAALKES JEFFREY T & ANNA J",
-      "address": "BEG 669 FT W SE COR SE1/4 TH N 669.11 FT W 20 FT SELY 669.41 FT M-L TO BEG EXC S 40 FT FOR RD. SEC 17-25-2E, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:43.587256+00:00",
-      "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "d5859cf6c2ed",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "WADE TOMMY L ETUX",
-      "address": "1737 S WOODLAWN BLVD, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:43.597659+00:00",
-      "firstSeenDate": "2026-09-10",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "05170b16b4c0",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "WAGES JAMES L",
-      "address": "3342 N COOLIDGE AVE, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:43.608184+00:00",
-      "firstSeenDate": "2026-09-10",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "8ca8e45dd453",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "WAGHER ROBERT V & CAROLYN S",
-      "address": "3258 S EXCHANGE PL, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:43.618627+00:00",
-      "firstSeenDate": "2026-09-10",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "c63a8d5c73a7",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "WAGNER IRENE K",
-      "address": "2812 E MENLO DR, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:43.629218+00:00",
-      "firstSeenDate": "2026-09-10",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "1681dc4ebe1a",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "XEUNXOM VEOMANY",
-      "address": "2201 E MACARTHUR RD, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:45.409210+00:00",
-      "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "0c2965cb762e",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "XILOJ MAXINE CRYSTAL",
-      "address": "2109 E MENLO DR, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:45.420361+00:00",
-      "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "0c45e9e48b89",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "XK HANDYMAN SERVICES LLC",
-      "address": "840 N GILMAN AVE, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:45.449220+00:00",
-      "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "7fe7ab172798",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "XOM MARKET",
-      "address": "3363 E 47TH ST S, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:45.460216+00:00",
-      "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "cb82353485c1",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "YACHT SEASON LLC",
-      "address": "123 S BALTIMORE AVE DERBY, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:47.466351+00:00",
-      "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "21d2b65f497d",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "YAEGER DORA LEA",
-      "address": "455 S MAPLE LN, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:47.477729+00:00",
-      "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "3cb7781e0e6a",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "YAGER GARY L & LORRI L",
-      "address": "31711 W HARRY, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:47.488760+00:00",
-      "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "9b92d3b57273",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "YAKSHAW RONALD A",
-      "address": "10 N BROOKFIELD DR EASTBOROUGH, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:47.499625+00:00",
-      "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "df9db0417db0",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "YAKSHAW RONALD A",
-      "address": "29940 W 71ST ST S, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:47.510722+00:00",
-      "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "544ad51945cb",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "YANEZ BRENDA Y",
-      "address": "1246 N POPLAR AVE, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:47.521224+00:00",
-      "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "121fe32519d1",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "YANEZ CRUZ YVETTE",
-      "address": "126 W ALEY WAY, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:47.531577+00:00",
-      "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "dd61e8b93a95",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "YANEZ CRUZ YVETTE",
-      "address": "LOTS 171-172 NORTH LAWN ADD., Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:47.542714+00:00",
-      "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "26da70e13ded",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "YANEZ SAMI",
-      "address": "4979 S CEDARDALE AVE, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:47.553585+00:00",
-      "firstSeenDate": "2026-09-11",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "54dcba550761",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "YANEZ SAMI",
-      "address": "4988 S CEDARDALE AVE, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:47.564254+00:00",
-      "firstSeenDate": "2026-11-25",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "6e95065d953a",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "Z CORP LOGISTICS INC",
-      "address": "229 S GRAND MERE CT, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:49.246736+00:00",
-      "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "69d41b979cca",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "Z TAYLOR ENTERPRISES LLC",
-      "address": "120 W 2ND AVE CHENEY, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:49.257656+00:00",
-      "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "2d03f0b406c1",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "Z TAYLOR ENTERPRISES LLC",
-      "address": "1430 S DODGE AVE, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:49.269184+00:00",
-      "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "529ba2df0e7a",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "Z TAYLOR ENTERPRISES LLC",
-      "address": "1622 S MARTINSON AVE, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:49.279201+00:00",
-      "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "25d15736a6b7",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "Z TAYLOR ENTERPRISES LLC",
-      "address": "1914 S BONN AVE, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:49.289759+00:00",
-      "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "017f27b05d99",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "Z TAYLOR ENTERPRISES LLC",
-      "address": "1920 S BONN AVE, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:49.300665+00:00",
-      "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "cb6e71fd03a5",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "Z TAYLOR ENTERPRISES LLC",
-      "address": "214 W 5TH ST VALLEY CENTER, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:49.311398+00:00",
-      "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "e5bb2772a809",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "Z TAYLOR ENTERPRISES LLC",
-      "address": "3133 W DORA ST, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:49.322281+00:00",
-      "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "d61a478b462f",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "Z TAYLOR ENTERPRISES LLC",
-      "address": "4508 S CHERRY AVE, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:49.333190+00:00",
-      "firstSeenDate": "2026-09-01",
-      "lastSeenDate": "2026-12-08"
-    },
-    {
-      "id": "52b741c35a6e",
-      "county": "sedgwick",
-      "type": "tax-delinquent",
-      "owner": "ZACHARE JOSEPH L",
-      "address": "602 E MACARTHUR RD, Wichita KS",
-      "amount": null,
-      "filingDate": null,
-      "caseNumber": null,
-      "notes": "Real estate tax delinquent \u2014 Sedgwick County Treasurer",
-      "scrapedAt": "2026-12-08T21:25:49.343697+00:00",
-      "firstSeenDate": "2026-07-03",
       "lastSeenDate": "2026-12-08"
     },
     {
