@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T02:56:36.292010+00:00",
+  "lastUpdated": "2026-12-12T02:47:54.738876+00:00",
   "county": "sumner",
   "totalLeads": 1,
   "sources": {
@@ -19,9 +19,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Sumner County Sheriff Sale \u2014 sumnersheriff.net",
-      "scrapedAt": "2026-12-11T02:56:30.062748+00:00",
+      "scrapedAt": "2026-12-12T02:47:49.288760+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-10"
+      "lastSeenDate": "2026-12-11"
     }
   ]
 }
