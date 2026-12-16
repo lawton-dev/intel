@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T07:02:54.450673+00:00",
+  "lastUpdated": "2026-12-16T04:38:44.106709+00:00",
   "county": "tarrant",
   "totalLeads": 5,
   "sources": {
@@ -19,7 +19,7 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Monthly tax sale \u2014 Tarrant County Constable 3",
-      "scrapedAt": "2026-12-15T07:02:54.449965+00:00",
+      "scrapedAt": "2026-12-16T04:38:44.106169+00:00",
       "firstSeenDate": "2026-11-02",
       "lastSeenDate": "2026-12-15"
     },
@@ -33,7 +33,7 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Monthly tax sale \u2014 Tarrant County Constable 3",
-      "scrapedAt": "2026-12-15T07:02:54.450030+00:00",
+      "scrapedAt": "2026-12-16T04:38:44.106234+00:00",
       "firstSeenDate": "2026-11-02",
       "lastSeenDate": "2026-12-15"
     },
@@ -47,7 +47,7 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Monthly tax sale \u2014 Tarrant County Constable 3",
-      "scrapedAt": "2026-12-15T07:02:54.450064+00:00",
+      "scrapedAt": "2026-12-16T04:38:44.106262+00:00",
       "firstSeenDate": "2026-11-02",
       "lastSeenDate": "2026-12-15"
     },
@@ -61,7 +61,7 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Monthly tax sale \u2014 Tarrant County Constable 3",
-      "scrapedAt": "2026-12-15T07:02:54.450137+00:00",
+      "scrapedAt": "2026-12-16T04:38:44.106322+00:00",
       "firstSeenDate": "2026-11-02",
       "lastSeenDate": "2026-12-15"
     },
@@ -75,7 +75,7 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Monthly tax sale \u2014 Tarrant County Constable 3",
-      "scrapedAt": "2026-12-15T07:02:54.450213+00:00",
+      "scrapedAt": "2026-12-16T04:38:44.106377+00:00",
       "firstSeenDate": "2026-11-02",
       "lastSeenDate": "2026-12-15"
     }
