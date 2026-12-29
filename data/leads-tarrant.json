@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T20:20:40.363757+00:00",
+  "lastUpdated": "2026-12-29T17:35:59.852360+00:00",
   "county": "tarrant",
   "totalLeads": 5,
   "sources": {
@@ -19,9 +19,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Monthly tax sale \u2014 Tarrant County Constable 3",
-      "scrapedAt": "2026-12-28T20:20:40.363308+00:00",
+      "scrapedAt": "2026-12-29T17:35:59.851729+00:00",
       "firstSeenDate": "2026-11-02",
-      "lastSeenDate": "2026-12-28"
+      "lastSeenDate": "2026-12-29"
     },
     {
       "id": "6f962c130e1d",
@@ -33,9 +33,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Monthly tax sale \u2014 Tarrant County Constable 3",
-      "scrapedAt": "2026-12-28T20:20:40.363349+00:00",
+      "scrapedAt": "2026-12-29T17:35:59.851786+00:00",
       "firstSeenDate": "2026-11-02",
-      "lastSeenDate": "2026-12-28"
+      "lastSeenDate": "2026-12-29"
     },
     {
       "id": "85e768803d7b",
@@ -47,9 +47,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Monthly tax sale \u2014 Tarrant County Constable 3",
-      "scrapedAt": "2026-12-28T20:20:40.363371+00:00",
+      "scrapedAt": "2026-12-29T17:35:59.851819+00:00",
       "firstSeenDate": "2026-11-02",
-      "lastSeenDate": "2026-12-28"
+      "lastSeenDate": "2026-12-29"
     },
     {
       "id": "cdfbd8c9f3c4",
@@ -61,9 +61,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Monthly tax sale \u2014 Tarrant County Constable 3",
-      "scrapedAt": "2026-12-28T20:20:40.363419+00:00",
+      "scrapedAt": "2026-12-29T17:35:59.851889+00:00",
       "firstSeenDate": "2026-11-02",
-      "lastSeenDate": "2026-12-28"
+      "lastSeenDate": "2026-12-29"
     },
     {
       "id": "f7c06a6c8f9d",
@@ -75,9 +75,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Monthly tax sale \u2014 Tarrant County Constable 3",
-      "scrapedAt": "2026-12-28T20:20:40.363462+00:00",
+      "scrapedAt": "2026-12-29T17:35:59.851955+00:00",
       "firstSeenDate": "2026-11-02",
-      "lastSeenDate": "2026-12-28"
+      "lastSeenDate": "2026-12-29"
     }
   ]
 }
