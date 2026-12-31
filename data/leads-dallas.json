@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T20:46:36.658244+00:00",
+  "lastUpdated": "2026-12-31T17:35:16.308483+00:00",
   "county": "dallas",
   "totalLeads": 1,
   "sources": {
@@ -19,9 +19,9 @@
       "filingDate": null,
       "caseNumber": null,
       "notes": "Struck-off property \u2014 Dallas County Public Works",
-      "scrapedAt": "2026-12-30T20:46:36.657817+00:00",
+      "scrapedAt": "2026-12-31T17:35:16.308186+00:00",
       "firstSeenDate": "2026-07-03",
-      "lastSeenDate": "2026-12-30"
+      "lastSeenDate": "2026-12-31"
     }
   ]
 }
